@@ -40,9 +40,6 @@ To install and work on this application:
 5. Make sure that the necessary tables are set up in Supabase
 6. Create a `.env` file with SUPABASE_URL and SUPABASE_KEY
 
-More information about the database setup can be found in
-[docs/setup.md](docs/setup.md).
-
 ## Running the Application
 
 To run the application, open the terminal in the project folder and enter:
