@@ -17,6 +17,10 @@ I also incorporated Chart.js to show the number of recipes based on ingredient
 matches and Annyang to allow users to browse different seasons through voice
 commands!
 
+## Website Link
+
+https://recipe-finder-mu-swart.vercel.app
+
 ## Target Browsers
 
 My website was designed for desktop browsers such as Google Chrome and Safari.
@@ -46,8 +50,8 @@ To run the application, open the terminal in the project folder and enter:
 
 `node index.js`
 
-Once the server is running, go to https://recipe-finder-mu-swart.vercel.app in
-your browser to access the website.
+Once the server is running, go to http://localhost:3000 in your browser to
+access the website.
 
 ## API Endpoints
 
