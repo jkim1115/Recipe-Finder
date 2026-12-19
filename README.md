@@ -46,8 +46,8 @@ To run the application, open the terminal in the project folder and enter:
 
 `node index.js`
 
-Once the server is running, go to http://localhost:3000 in your browser to
-access the website.
+Once the server is running, go to https://recipe-finder-mu-swart.vercel.app in
+your browser to access the website.
 
 ## API Endpoints
 
