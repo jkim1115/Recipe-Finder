@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipe Finder - Home</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/annyang/2.6.1/annyang.min.js" defer></script>
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <h1>Recipe Finder</h1>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="help.html">Help</a>
+            <a href="favorites.html">Favorites</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="search-section">
+            <h2>Find a Recipe</h2>
+
+            <form onsubmit="searchRecipes(); return false;">
+                <label for="ingredients">Ingredients you have:</label>
+                <input type="text" id="ingredients"
+                    placeholder="e.g. eggs, spinach, rice" required>
+                <button type="submit">Search</button>
+            </form>
+
+            <p>Separate each ingredient with a comma.</p>
+        </section>
+
+        <section class="season-section">
+            <h2>Browse by Season</h2>
+
+            <button onclick="loadSeason('spring')">Spring</button>
+            <button onclick="loadSeason('summer')">Summer</button>
+            <button onclick="loadSeason('fall')">Fall</button>
+            <button onclick="loadSeason('winter')">Winter</button>
+
+            <p>Voice Commands: Try saying "Show spring", "Show summer", "Show fall", or "Show winter".</p>
+
+            <button onclick="startVoiceCommands()">Start Voice Commands</button>
+            <button onclick="stopVoiceCommands()">Stop Voice Commands</button>
+        </section>
+
+        <section class="results-section">
+            <h2>Recipe Ideas</h2>
+            <p id="status"></p>
+            <div id="chartContainer" style="display: none;">
+                <h3>Ingredient Match Breakdown</h3>
+                <canvas id="matchChart"></canvas>
+            </div>
+            <div id="recipeResults"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Recipe Finder | Recipe data from TheMealDB</p>
+    </footer>
+</body>
+</html>

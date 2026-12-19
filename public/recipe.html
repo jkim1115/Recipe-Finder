@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipe Finder - Recipe Details</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="recipe.js" defer></script>
+    <script src="favorites.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <h1>Recipe Finder</h1>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="help.html">Help</a>
+            <a href="favorites.html">Favorites</a>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <p id="status"></p>
+            <h2 id="recipeName"></h2>
+            <img id="recipeImage" alt="Recipe image">
+            <p id="recipeCategory"></p>
+            <button onclick="saveRecipe()">Save to Favorites</button>
+        </section>
+
+        <section>
+            <h2>Ingredients</h2>
+            <ul id="ingredientList"></ul>
+        </section>
+
+        <section>
+            <h2>Cooking Instructions</h2>
+            <p id="instructions"></p>
+        </section>
+
+        <a href="index.html">Back to Home</a>
+    </main>
+
+    <footer>
+        <p>Recipe Finder | Recipe data from TheMealDB</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipe Finder - Favorites</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <script src="favorites.js" defer></script>
+</head>
+
+<body onload="loadFavorites()">
+    <header>
+        <h1>Recipe Finder</h1>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="help.html">Help</a>
+            <a href="favorites.html">Favorites</a>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>My Favorite Recipes</h2>
+            <p>View the recipes you have saved for later.</p>
+            <p id="status"></p>
+            <div id="recipeResults"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Recipe Finder | Recipe data from TheMealDB</p>
+    </footer>
+</body>
+</html>
